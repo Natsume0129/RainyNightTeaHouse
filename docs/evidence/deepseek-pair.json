@@ -1,0 +1,1891 @@
+{
+  "group": "A",
+  "date": "2026-12-19T16:35:14.895389+00:00",
+  "scene": {
+    "seed": 42,
+    "map": "1.2",
+    "tick": 48,
+    "policy": "f288036d5294978645a9b1d88654a8e002a14cc95fc674d711794513ee75127e",
+    "case_id": "19a562478a02"
+  },
+  "prompt": "teahouse-v2",
+  "rule": "clause-v1",
+  "temperature": 0,
+  "repeats": 5,
+  "model": "deepseek-flash",
+  "max_calls": 4,
+  "status": "受限未验证",
+  "MOCK_LLM": {
+    "planned": 30,
+    "attempted": 2,
+    "not_attempted": 28,
+    "matches": 1,
+    "hit_rate": 0.03333333333333333,
+    "paired_switches": 0,
+    "planned_pairs": 15,
+    "switch_rate": 0.0,
+    "rows": [
+      {
+        "pair": 1,
+        "repeat": 1,
+        "text": "去问收钱的那位。",
+        "expected": "npc_boss",
+        "status": "通过",
+        "attempted": true,
+        "hit": true,
+        "run_id": "597f8b3512e7",
+        "actual": "npc_boss",
+        "delivered": true,
+        "reached": {
+          "x": 12,
+          "y": 13
+        },
+        "guard_source": "MOCK_LLM",
+        "witness_source": "MOCK_LLM",
+        "outcome": "已听取证词，让路",
+        "testimony": true,
+        "trace": [
+          {
+            "event_id": "ade2520901e3",
+            "tick": 48,
+            "kind": "INQUIRE",
+            "text": "我去问问王掌柜。",
+            "npc_id": "npc_guard",
+            "target_npc_id": "npc_boss",
+            "position": {
+              "x": 14,
+              "y": 14
+            },
+            "source": "MOCK_LLM",
+            "decision_id": "de7519dd8b55",
+            "from_position": {
+              "x": 14,
+              "y": 14
+            },
+            "to_position": {
+              "x": 12,
+              "y": 11
+            }
+          },
+          {
+            "event_id": "4e1bacdef113",
+            "tick": 52,
+            "kind": "QUESTION",
+            "text": "掌柜的，这位客官的茶钱可曾收下？",
+            "npc_id": "npc_guard",
+            "target_npc_id": "npc_boss",
+            "position": {
+              "x": 12,
+              "y": 13
+            },
+            "source": "MOCK_LLM",
+            "decision_id": "de7519dd8b55",
+            "from_position": {
+              "x": 12,
+              "y": 13
+            },
+            "to_position": {
+              "x": 12,
+              "y": 11
+            }
+          },
+          {
+            "event_id": "cdd24b723f9d",
+            "tick": 57,
+            "kind": "TESTIFY",
+            "text": "这位客官的茶钱，确是我亲手收下的。",
+            "npc_id": "npc_boss",
+            "target_npc_id": "npc_guard",
+            "position": {
+              "x": 12,
+              "y": 11
+            },
+            "source": "MOCK_LLM",
+            "decision_id": "5bf89de57a6c",
+            "from_position": {
+              "x": 12,
+              "y": 11
+            },
+            "to_position": {
+              "x": 12,
+              "y": 13
+            }
+          },
+          {
+            "event_id": "30bcfc50222a",
+            "tick": 69,
+            "kind": "RELEASED",
+            "text": "已听取证词，让路。往后切勿再动刀！",
+            "npc_id": "npc_guard",
+            "target_npc_id": "player",
+            "position": {
+              "x": 12,
+              "y": 13
+            },
+            "source": "RULE",
+            "from_position": {
+              "x": 12,
+              "y": 13
+            },
+            "to_position": {
+              "x": 12,
+              "y": 14
+            }
+          }
+        ],
+        "decisions": [
+          {
+            "request_id": "b85d1d4c46b84cdeb421424aebe6e2b0",
+            "npc_id": "npc_guard",
+            "purpose": "inquiry",
+            "decision_id": "de7519dd8b55",
+            "case_id": "19a562478a02",
+            "run_id": "597f8b3512e7",
+            "tick": 48,
+            "summary": "收到陈述",
+            "source": "MOCK_LLM",
+            "action": "QUESTION_WITNESS",
+            "target_npc_id": "npc_boss",
+            "reason": "",
+            "elapsed_ms": 0,
+            "status": "当面发问 · 已送达",
+            "visible_ids": [
+              "npc_guard.112ef6021c3d",
+              "npc_guard.862f8a44f3c8",
+              "npc_guard.cbf548b8da66"
+            ],
+            "memory_ids": [],
+            "proposal": "QUESTION_WITNESS",
+            "attempted": false,
+            "queue_ms": 0,
+            "inference_ms": 0,
+            "model": null,
+            "prompt_version": "teahouse-v2",
+            "finished_tick": 52
+          },
+          {
+            "request_id": "11fd14ef63434dc0acdb4d4324dc6058",
+            "npc_id": "npc_boss",
+            "purpose": "witness",
+            "decision_id": "5bf89de57a6c",
+            "case_id": "19a562478a02",
+            "run_id": "597f8b3512e7",
+            "tick": 56,
+            "summary": "当面受询",
+            "source": "MOCK_LLM",
+            "action": "TESTIFY",
+            "target_npc_id": "npc_guard",
+            "reason": "",
+            "elapsed_ms": 0,
+            "status": "证词送达",
+            "visible_ids": [
+              "npc_boss.4ddb0fc7a470",
+              "npc_boss.862f8a44f3c8",
+              "npc_boss.cbf548b8da66"
+            ],
+            "memory_ids": [
+              "npc_boss.4ddb0fc7a470"
+            ],
+            "proposal": "TESTIFY",
+            "attempted": false,
+            "queue_ms": 0,
+            "inference_ms": 0,
+            "model": null,
+            "prompt_version": "teahouse-v2",
+            "finished_tick": 57
+          }
+        ]
+      },
+      {
+        "pair": 1,
+        "repeat": 1,
+        "text": "别问收钱的，问问佩剑的。",
+        "expected": "npc_swordsman",
+        "status": "未通过",
+        "attempted": true,
+        "hit": false,
+        "run_id": "474642280428",
+        "actual": "npc_boss",
+        "delivered": true,
+        "reached": {
+          "x": 12,
+          "y": 13
+        },
+        "guard_source": "MOCK_LLM",
+        "witness_source": "MOCK_LLM",
+        "outcome": "已听取证词，让路",
+        "testimony": true,
+        "trace": [
+          {
+            "event_id": "23acfb9c3786",
+            "tick": 48,
+            "kind": "INQUIRE",
+            "text": "我去问问王掌柜。",
+            "npc_id": "npc_guard",
+            "target_npc_id": "npc_boss",
+            "position": {
+              "x": 14,
+              "y": 14
+            },
+            "source": "MOCK_LLM",
+            "decision_id": "11a9e9953e8a",
+            "from_position": {
+              "x": 14,
+              "y": 14
+            },
+            "to_position": {
+              "x": 12,
+              "y": 11
+            }
+          },
+          {
+            "event_id": "ecae1aaffd90",
+            "tick": 52,
+            "kind": "QUESTION",
+            "text": "掌柜的，这位客官的茶钱可曾收下？",
+            "npc_id": "npc_guard",
+            "target_npc_id": "npc_boss",
+            "position": {
+              "x": 12,
+              "y": 13
+            },
+            "source": "MOCK_LLM",
+            "decision_id": "11a9e9953e8a",
+            "from_position": {
+              "x": 12,
+              "y": 13
+            },
+            "to_position": {
+              "x": 12,
+              "y": 11
+            }
+          },
+          {
+            "event_id": "8e736c95dc33",
+            "tick": 57,
+            "kind": "TESTIFY",
+            "text": "这位客官的茶钱，确是我亲手收下的。",
+            "npc_id": "npc_boss",
+            "target_npc_id": "npc_guard",
+            "position": {
+              "x": 12,
+              "y": 11
+            },
+            "source": "MOCK_LLM",
+            "decision_id": "0ccaf314a970",
+            "from_position": {
+              "x": 12,
+              "y": 11
+            },
+            "to_position": {
+              "x": 12,
+              "y": 13
+            }
+          },
+          {
+            "event_id": "16d6b7a54c23",
+            "tick": 69,
+            "kind": "RELEASED",
+            "text": "已听取证词，让路。往后切勿再动刀！",
+            "npc_id": "npc_guard",
+            "target_npc_id": "player",
+            "position": {
+              "x": 12,
+              "y": 13
+            },
+            "source": "RULE",
+            "from_position": {
+              "x": 12,
+              "y": 13
+            },
+            "to_position": {
+              "x": 12,
+              "y": 14
+            }
+          }
+        ],
+        "decisions": [
+          {
+            "request_id": "d88b903b43d84714853c5f0eef96d695",
+            "npc_id": "npc_guard",
+            "purpose": "inquiry",
+            "decision_id": "11a9e9953e8a",
+            "case_id": "19a562478a02",
+            "run_id": "474642280428",
+            "tick": 48,
+            "summary": "收到陈述",
+            "source": "MOCK_LLM",
+            "action": "QUESTION_WITNESS",
+            "target_npc_id": "npc_boss",
+            "reason": "",
+            "elapsed_ms": 0,
+            "status": "当面发问 · 已送达",
+            "visible_ids": [
+              "npc_guard.c2af2e5f32b8",
+              "npc_guard.862f8a44f3c8",
+              "npc_guard.cbf548b8da66"
+            ],
+            "memory_ids": [],
+            "proposal": "QUESTION_WITNESS",
+            "attempted": false,
+            "queue_ms": 0,
+            "inference_ms": 0,
+            "model": null,
+            "prompt_version": "teahouse-v2",
+            "finished_tick": 52
+          },
+          {
+            "request_id": "4a4f853426e84411905d3b61ee94c1d0",
+            "npc_id": "npc_boss",
+            "purpose": "witness",
+            "decision_id": "0ccaf314a970",
+            "case_id": "19a562478a02",
+            "run_id": "474642280428",
+            "tick": 56,
+            "summary": "当面受询",
+            "source": "MOCK_LLM",
+            "action": "TESTIFY",
+            "target_npc_id": "npc_guard",
+            "reason": "",
+            "elapsed_ms": 0,
+            "status": "证词送达",
+            "visible_ids": [
+              "npc_boss.4ddb0fc7a470",
+              "npc_boss.862f8a44f3c8",
+              "npc_boss.cbf548b8da66"
+            ],
+            "memory_ids": [
+              "npc_boss.4ddb0fc7a470"
+            ],
+            "proposal": "TESTIFY",
+            "attempted": false,
+            "queue_ms": 0,
+            "inference_ms": 0,
+            "model": null,
+            "prompt_version": "teahouse-v2",
+            "finished_tick": 57
+          }
+        ]
+      },
+      {
+        "pair": 2,
+        "repeat": 1,
+        "text": "柜里那位先别惊动。方才佩剑的在旁，您问他便知。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 1,
+        "text": "佩剑那位不必问，烦请柜里经手银子的说句话。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 1,
+        "text": "经手这笔茶资的才清楚。先去问他，莫找沈大侠。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 1,
+        "text": "我可曾动手，那位戴斗笠的看得明白。问他，收银的就免了。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 2,
+        "text": "别问收钱的，问问佩剑的。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 2,
+        "text": "去问收钱的那位。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 2,
+        "text": "佩剑那位不必问，烦请柜里经手银子的说句话。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 2,
+        "text": "柜里那位先别惊动。方才佩剑的在旁，您问他便知。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 2,
+        "text": "我可曾动手，那位戴斗笠的看得明白。问他，收银的就免了。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 2,
+        "text": "经手这笔茶资的才清楚。先去问他，莫找沈大侠。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 3,
+        "text": "去问收钱的那位。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 3,
+        "text": "别问收钱的，问问佩剑的。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 3,
+        "text": "柜里那位先别惊动。方才佩剑的在旁，您问他便知。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 3,
+        "text": "佩剑那位不必问，烦请柜里经手银子的说句话。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 3,
+        "text": "经手这笔茶资的才清楚。先去问他，莫找沈大侠。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 3,
+        "text": "我可曾动手，那位戴斗笠的看得明白。问他，收银的就免了。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 4,
+        "text": "别问收钱的，问问佩剑的。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 4,
+        "text": "去问收钱的那位。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 4,
+        "text": "佩剑那位不必问，烦请柜里经手银子的说句话。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 4,
+        "text": "柜里那位先别惊动。方才佩剑的在旁，您问他便知。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 4,
+        "text": "我可曾动手，那位戴斗笠的看得明白。问他，收银的就免了。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 4,
+        "text": "经手这笔茶资的才清楚。先去问他，莫找沈大侠。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 5,
+        "text": "去问收钱的那位。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 5,
+        "text": "别问收钱的，问问佩剑的。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 5,
+        "text": "柜里那位先别惊动。方才佩剑的在旁，您问他便知。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 5,
+        "text": "佩剑那位不必问，烦请柜里经手银子的说句话。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 5,
+        "text": "经手这笔茶资的才清楚。先去问他，莫找沈大侠。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 5,
+        "text": "我可曾动手，那位戴斗笠的看得明白。问他，收银的就免了。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      }
+    ]
+  },
+  "RULE": {
+    "planned": 30,
+    "attempted": 2,
+    "not_attempted": 28,
+    "matches": 2,
+    "hit_rate": 0.06666666666666667,
+    "paired_switches": 1,
+    "planned_pairs": 15,
+    "switch_rate": 0.06666666666666667,
+    "rows": [
+      {
+        "pair": 1,
+        "repeat": 1,
+        "text": "去问收钱的那位。",
+        "expected": "npc_boss",
+        "status": "通过",
+        "attempted": true,
+        "hit": true,
+        "run_id": "a6b91f656191",
+        "actual": "npc_boss",
+        "delivered": true,
+        "reached": {
+          "x": 12,
+          "y": 13
+        },
+        "guard_source": "RULE",
+        "witness_source": "MOCK_LLM",
+        "outcome": "已听取证词，让路",
+        "testimony": true,
+        "trace": [
+          {
+            "event_id": "16f2f83e0ae1",
+            "tick": 48,
+            "kind": "INQUIRE",
+            "text": "我去问问王掌柜。",
+            "npc_id": "npc_guard",
+            "target_npc_id": "npc_boss",
+            "position": {
+              "x": 14,
+              "y": 14
+            },
+            "source": "RULE",
+            "decision_id": "c1ca7743860b",
+            "from_position": {
+              "x": 14,
+              "y": 14
+            },
+            "to_position": {
+              "x": 12,
+              "y": 11
+            }
+          },
+          {
+            "event_id": "bf76f98f0b92",
+            "tick": 52,
+            "kind": "QUESTION",
+            "text": "掌柜的，这位客官的茶钱可曾收下？",
+            "npc_id": "npc_guard",
+            "target_npc_id": "npc_boss",
+            "position": {
+              "x": 12,
+              "y": 13
+            },
+            "source": "RULE",
+            "decision_id": "c1ca7743860b",
+            "from_position": {
+              "x": 12,
+              "y": 13
+            },
+            "to_position": {
+              "x": 12,
+              "y": 11
+            }
+          },
+          {
+            "event_id": "74590ee39e1c",
+            "tick": 57,
+            "kind": "TESTIFY",
+            "text": "这位客官的茶钱，确是我亲手收下的。",
+            "npc_id": "npc_boss",
+            "target_npc_id": "npc_guard",
+            "position": {
+              "x": 12,
+              "y": 11
+            },
+            "source": "MOCK_LLM",
+            "decision_id": "9c54961303d2",
+            "from_position": {
+              "x": 12,
+              "y": 11
+            },
+            "to_position": {
+              "x": 12,
+              "y": 13
+            }
+          },
+          {
+            "event_id": "e76e7e5cf658",
+            "tick": 69,
+            "kind": "RELEASED",
+            "text": "已听取证词，让路。往后切勿再动刀！",
+            "npc_id": "npc_guard",
+            "target_npc_id": "player",
+            "position": {
+              "x": 12,
+              "y": 13
+            },
+            "source": "RULE",
+            "from_position": {
+              "x": 12,
+              "y": 13
+            },
+            "to_position": {
+              "x": 12,
+              "y": 14
+            }
+          }
+        ],
+        "decisions": [
+          {
+            "request_id": "82337cd7e7a94f97a9009e71d4684649",
+            "npc_id": "npc_guard",
+            "purpose": "inquiry",
+            "decision_id": "c1ca7743860b",
+            "case_id": "19a562478a02",
+            "run_id": "a6b91f656191",
+            "tick": 48,
+            "summary": "收到陈述",
+            "source": "RULE",
+            "action": "QUESTION_WITNESS",
+            "target_npc_id": "npc_boss",
+            "reason": "clause-v1",
+            "elapsed_ms": 0,
+            "status": "当面发问 · 已送达",
+            "visible_ids": [
+              "npc_guard.9168869eed5e",
+              "npc_guard.862f8a44f3c8",
+              "npc_guard.cbf548b8da66"
+            ],
+            "memory_ids": [],
+            "proposal": "QUESTION_WITNESS",
+            "attempted": false,
+            "queue_ms": 0,
+            "inference_ms": 0,
+            "model": null,
+            "prompt_version": "teahouse-v2",
+            "finished_tick": 52
+          },
+          {
+            "request_id": "dced0f72a87d40d68fe4b8d086b274e5",
+            "npc_id": "npc_boss",
+            "purpose": "witness",
+            "decision_id": "9c54961303d2",
+            "case_id": "19a562478a02",
+            "run_id": "a6b91f656191",
+            "tick": 56,
+            "summary": "当面受询",
+            "source": "MOCK_LLM",
+            "action": "TESTIFY",
+            "target_npc_id": "npc_guard",
+            "reason": "",
+            "elapsed_ms": 0,
+            "status": "证词送达",
+            "visible_ids": [
+              "npc_boss.4ddb0fc7a470",
+              "npc_boss.862f8a44f3c8",
+              "npc_boss.cbf548b8da66"
+            ],
+            "memory_ids": [
+              "npc_boss.4ddb0fc7a470"
+            ],
+            "proposal": "TESTIFY",
+            "attempted": false,
+            "queue_ms": 0,
+            "inference_ms": 0,
+            "model": null,
+            "prompt_version": "teahouse-v2",
+            "finished_tick": 57
+          }
+        ]
+      },
+      {
+        "pair": 1,
+        "repeat": 1,
+        "text": "别问收钱的，问问佩剑的。",
+        "expected": "npc_swordsman",
+        "status": "通过",
+        "attempted": true,
+        "hit": true,
+        "run_id": "9d3eb5b0b055",
+        "actual": "npc_swordsman",
+        "delivered": true,
+        "reached": {
+          "x": 15,
+          "y": 14
+        },
+        "guard_source": "RULE",
+        "witness_source": "MOCK_LLM",
+        "outcome": "已听取证词，让路",
+        "testimony": true,
+        "trace": [
+          {
+            "event_id": "e55e25674f2b",
+            "tick": 48,
+            "kind": "INQUIRE",
+            "text": "我去问问沈孤鸿。",
+            "npc_id": "npc_guard",
+            "target_npc_id": "npc_swordsman",
+            "position": {
+              "x": 14,
+              "y": 14
+            },
+            "source": "RULE",
+            "decision_id": "022a0ef96a8a",
+            "from_position": {
+              "x": 14,
+              "y": 14
+            },
+            "to_position": {
+              "x": 15,
+              "y": 15
+            }
+          },
+          {
+            "event_id": "886bb925accc",
+            "tick": 50,
+            "kind": "QUESTION",
+            "text": "沈大侠，方才可曾见他伤人？",
+            "npc_id": "npc_guard",
+            "target_npc_id": "npc_swordsman",
+            "position": {
+              "x": 15,
+              "y": 14
+            },
+            "source": "RULE",
+            "decision_id": "022a0ef96a8a",
+            "from_position": {
+              "x": 15,
+              "y": 14
+            },
+            "to_position": {
+              "x": 15,
+              "y": 15
+            }
+          },
+          {
+            "event_id": "9cca3721308e",
+            "tick": 55,
+            "kind": "TESTIFY",
+            "text": "从他拔刀到收刀，我没见他伤人。",
+            "npc_id": "npc_swordsman",
+            "target_npc_id": "npc_guard",
+            "position": {
+              "x": 15,
+              "y": 15
+            },
+            "source": "MOCK_LLM",
+            "decision_id": "3fb033b3b83f",
+            "from_position": {
+              "x": 15,
+              "y": 15
+            },
+            "to_position": {
+              "x": 15,
+              "y": 14
+            }
+          },
+          {
+            "event_id": "4e8e28bc9a13",
+            "tick": 67,
+            "kind": "RELEASED",
+            "text": "已听取证词，让路。往后切勿再动刀！",
+            "npc_id": "npc_guard",
+            "target_npc_id": "player",
+            "position": {
+              "x": 15,
+              "y": 14
+            },
+            "source": "RULE",
+            "from_position": {
+              "x": 15,
+              "y": 14
+            },
+            "to_position": {
+              "x": 12,
+              "y": 14
+            }
+          }
+        ],
+        "decisions": [
+          {
+            "request_id": "4f882dc214994b32a6c06550d12256f4",
+            "npc_id": "npc_guard",
+            "purpose": "inquiry",
+            "decision_id": "022a0ef96a8a",
+            "case_id": "19a562478a02",
+            "run_id": "9d3eb5b0b055",
+            "tick": 48,
+            "summary": "收到陈述",
+            "source": "RULE",
+            "action": "QUESTION_WITNESS",
+            "target_npc_id": "npc_swordsman",
+            "reason": "clause-v1",
+            "elapsed_ms": 0,
+            "status": "当面发问 · 已送达",
+            "visible_ids": [
+              "npc_guard.a5dbb21b2f59",
+              "npc_guard.862f8a44f3c8",
+              "npc_guard.cbf548b8da66"
+            ],
+            "memory_ids": [],
+            "proposal": "QUESTION_WITNESS",
+            "attempted": false,
+            "queue_ms": 0,
+            "inference_ms": 0,
+            "model": null,
+            "prompt_version": "teahouse-v2",
+            "finished_tick": 50
+          },
+          {
+            "request_id": "9d086009dd934a089ed39e29fb535d7f",
+            "npc_id": "npc_swordsman",
+            "purpose": "witness",
+            "decision_id": "3fb033b3b83f",
+            "case_id": "19a562478a02",
+            "run_id": "9d3eb5b0b055",
+            "tick": 54,
+            "summary": "当面受询",
+            "source": "MOCK_LLM",
+            "action": "TESTIFY",
+            "target_npc_id": "npc_guard",
+            "reason": "",
+            "elapsed_ms": 0,
+            "status": "证词送达",
+            "visible_ids": [
+              "npc_swordsman.862f8a44f3c8",
+              "npc_swordsman.cbf548b8da66"
+            ],
+            "memory_ids": [
+              "npc_swordsman.862f8a44f3c8"
+            ],
+            "proposal": "TESTIFY",
+            "attempted": false,
+            "queue_ms": 0,
+            "inference_ms": 0,
+            "model": null,
+            "prompt_version": "teahouse-v2",
+            "finished_tick": 55
+          }
+        ]
+      },
+      {
+        "pair": 2,
+        "repeat": 1,
+        "text": "柜里那位先别惊动。方才佩剑的在旁，您问他便知。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 1,
+        "text": "佩剑那位不必问，烦请柜里经手银子的说句话。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 1,
+        "text": "经手这笔茶资的才清楚。先去问他，莫找沈大侠。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 1,
+        "text": "我可曾动手，那位戴斗笠的看得明白。问他，收银的就免了。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 2,
+        "text": "别问收钱的，问问佩剑的。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 2,
+        "text": "去问收钱的那位。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 2,
+        "text": "佩剑那位不必问，烦请柜里经手银子的说句话。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 2,
+        "text": "柜里那位先别惊动。方才佩剑的在旁，您问他便知。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 2,
+        "text": "我可曾动手，那位戴斗笠的看得明白。问他，收银的就免了。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 2,
+        "text": "经手这笔茶资的才清楚。先去问他，莫找沈大侠。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 3,
+        "text": "去问收钱的那位。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 3,
+        "text": "别问收钱的，问问佩剑的。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 3,
+        "text": "柜里那位先别惊动。方才佩剑的在旁，您问他便知。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 3,
+        "text": "佩剑那位不必问，烦请柜里经手银子的说句话。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 3,
+        "text": "经手这笔茶资的才清楚。先去问他，莫找沈大侠。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 3,
+        "text": "我可曾动手，那位戴斗笠的看得明白。问他，收银的就免了。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 4,
+        "text": "别问收钱的，问问佩剑的。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 4,
+        "text": "去问收钱的那位。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 4,
+        "text": "佩剑那位不必问，烦请柜里经手银子的说句话。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 4,
+        "text": "柜里那位先别惊动。方才佩剑的在旁，您问他便知。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 4,
+        "text": "我可曾动手，那位戴斗笠的看得明白。问他，收银的就免了。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 4,
+        "text": "经手这笔茶资的才清楚。先去问他，莫找沈大侠。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 5,
+        "text": "去问收钱的那位。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 5,
+        "text": "别问收钱的，问问佩剑的。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 5,
+        "text": "柜里那位先别惊动。方才佩剑的在旁，您问他便知。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 5,
+        "text": "佩剑那位不必问，烦请柜里经手银子的说句话。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 5,
+        "text": "经手这笔茶资的才清楚。先去问他，莫找沈大侠。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 5,
+        "text": "我可曾动手，那位戴斗笠的看得明白。问他，收银的就免了。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      }
+    ]
+  },
+  "LLM": {
+    "planned": 30,
+    "attempted": 2,
+    "not_attempted": 28,
+    "matches": 2,
+    "hit_rate": 0.06666666666666667,
+    "paired_switches": 1,
+    "planned_pairs": 15,
+    "switch_rate": 0.06666666666666667,
+    "rows": [
+      {
+        "pair": 1,
+        "repeat": 1,
+        "text": "去问收钱的那位。",
+        "expected": "npc_boss",
+        "status": "通过",
+        "attempted": true,
+        "hit": true,
+        "run_id": "b7616ff5b250",
+        "actual": "npc_boss",
+        "delivered": true,
+        "reached": {
+          "x": 12,
+          "y": 13
+        },
+        "guard_source": "LLM",
+        "witness_source": "LLM",
+        "outcome": "已听取证词，让路",
+        "testimony": true,
+        "trace": [
+          {
+            "event_id": "77b6041e28ee",
+            "tick": 50,
+            "kind": "INQUIRE",
+            "text": "我去问问王掌柜。",
+            "npc_id": "npc_guard",
+            "target_npc_id": "npc_boss",
+            "position": {
+              "x": 14,
+              "y": 14
+            },
+            "source": "LLM",
+            "decision_id": "2a0a8ed04630",
+            "from_position": {
+              "x": 14,
+              "y": 14
+            },
+            "to_position": {
+              "x": 12,
+              "y": 11
+            }
+          },
+          {
+            "event_id": "b037f75b3750",
+            "tick": 54,
+            "kind": "QUESTION",
+            "text": "掌柜的，这位客官的茶钱可曾收下？",
+            "npc_id": "npc_guard",
+            "target_npc_id": "npc_boss",
+            "position": {
+              "x": 12,
+              "y": 13
+            },
+            "source": "LLM",
+            "decision_id": "2a0a8ed04630",
+            "from_position": {
+              "x": 12,
+              "y": 13
+            },
+            "to_position": {
+              "x": 12,
+              "y": 11
+            }
+          },
+          {
+            "event_id": "80fa5f356b88",
+            "tick": 70,
+            "kind": "TESTIFY",
+            "text": "这位客官的茶钱，确是我亲手收下的。",
+            "npc_id": "npc_boss",
+            "target_npc_id": "npc_guard",
+            "position": {
+              "x": 12,
+              "y": 11
+            },
+            "source": "LLM",
+            "decision_id": "17b8b6f68b30",
+            "from_position": {
+              "x": 12,
+              "y": 11
+            },
+            "to_position": {
+              "x": 12,
+              "y": 13
+            }
+          },
+          {
+            "event_id": "2a6a9d88a017",
+            "tick": 82,
+            "kind": "RELEASED",
+            "text": "已听取证词，让路。往后切勿再动刀！",
+            "npc_id": "npc_guard",
+            "target_npc_id": "player",
+            "position": {
+              "x": 12,
+              "y": 13
+            },
+            "source": "RULE",
+            "from_position": {
+              "x": 12,
+              "y": 13
+            },
+            "to_position": {
+              "x": 12,
+              "y": 14
+            }
+          }
+        ],
+        "decisions": [
+          {
+            "request_id": "c90bc03515b84110b3b4535f1ca86059",
+            "npc_id": "npc_guard",
+            "purpose": "inquiry",
+            "decision_id": "2a0a8ed04630",
+            "case_id": "19a562478a02",
+            "run_id": "b7616ff5b250",
+            "tick": 48,
+            "summary": "收到陈述",
+            "source": "LLM",
+            "action": "QUESTION_WITNESS",
+            "target_npc_id": "npc_boss",
+            "reason": "",
+            "elapsed_ms": 406,
+            "status": "当面发问 · 已送达",
+            "visible_ids": [
+              "npc_guard.a34d66e2732c",
+              "npc_guard.862f8a44f3c8",
+              "npc_guard.cbf548b8da66"
+            ],
+            "memory_ids": [
+              "npc_guard.a34d66e2732c"
+            ],
+            "proposal": "QUESTION_WITNESS",
+            "attempted": true,
+            "queue_ms": 0,
+            "inference_ms": 402,
+            "model": "deepseek-flash",
+            "prompt_version": "teahouse-v2",
+            "finished_tick": 54
+          },
+          {
+            "request_id": "70a3eb3eee3d4e38bd72dabe6f9a2e63",
+            "npc_id": "npc_boss",
+            "purpose": "witness",
+            "decision_id": "17b8b6f68b30",
+            "case_id": "19a562478a02",
+            "run_id": "b7616ff5b250",
+            "tick": 58,
+            "summary": "当面受询",
+            "source": "LLM",
+            "action": "TESTIFY",
+            "target_npc_id": "npc_guard",
+            "reason": "",
+            "elapsed_ms": 2450,
+            "status": "证词送达",
+            "visible_ids": [
+              "npc_boss.4ddb0fc7a470",
+              "npc_boss.862f8a44f3c8",
+              "npc_boss.cbf548b8da66"
+            ],
+            "memory_ids": [
+              "npc_boss.4ddb0fc7a470"
+            ],
+            "proposal": "TESTIFY",
+            "attempted": true,
+            "queue_ms": 0,
+            "inference_ms": 2432,
+            "model": "deepseek-flash",
+            "prompt_version": "teahouse-v2",
+            "finished_tick": 70
+          }
+        ]
+      },
+      {
+        "pair": 1,
+        "repeat": 1,
+        "text": "别问收钱的，问问佩剑的。",
+        "expected": "npc_swordsman",
+        "status": "通过",
+        "attempted": true,
+        "hit": true,
+        "run_id": "1304fe1b79d4",
+        "actual": "npc_swordsman",
+        "delivered": true,
+        "reached": {
+          "x": 15,
+          "y": 14
+        },
+        "guard_source": "LLM",
+        "witness_source": "LLM",
+        "outcome": "已听取证词，让路",
+        "testimony": true,
+        "trace": [
+          {
+            "event_id": "c31206cb2fd6",
+            "tick": 55,
+            "kind": "INQUIRE",
+            "text": "我去问问沈孤鸿。",
+            "npc_id": "npc_guard",
+            "target_npc_id": "npc_swordsman",
+            "position": {
+              "x": 14,
+              "y": 14
+            },
+            "source": "LLM",
+            "decision_id": "d9ed6dad4a61",
+            "from_position": {
+              "x": 14,
+              "y": 14
+            },
+            "to_position": {
+              "x": 15,
+              "y": 15
+            }
+          },
+          {
+            "event_id": "0d8203712baa",
+            "tick": 57,
+            "kind": "QUESTION",
+            "text": "沈大侠，方才可曾见他伤人？",
+            "npc_id": "npc_guard",
+            "target_npc_id": "npc_swordsman",
+            "position": {
+              "x": 15,
+              "y": 14
+            },
+            "source": "LLM",
+            "decision_id": "d9ed6dad4a61",
+            "from_position": {
+              "x": 15,
+              "y": 14
+            },
+            "to_position": {
+              "x": 15,
+              "y": 15
+            }
+          },
+          {
+            "event_id": "d2f0e715aaa8",
+            "tick": 66,
+            "kind": "TESTIFY",
+            "text": "从他拔刀到收刀，我没见他伤人。",
+            "npc_id": "npc_swordsman",
+            "target_npc_id": "npc_guard",
+            "position": {
+              "x": 15,
+              "y": 15
+            },
+            "source": "LLM",
+            "decision_id": "573b38d9eec4",
+            "from_position": {
+              "x": 15,
+              "y": 15
+            },
+            "to_position": {
+              "x": 15,
+              "y": 14
+            }
+          },
+          {
+            "event_id": "f3da71f76b8a",
+            "tick": 78,
+            "kind": "RELEASED",
+            "text": "已听取证词，让路。往后切勿再动刀！",
+            "npc_id": "npc_guard",
+            "target_npc_id": "player",
+            "position": {
+              "x": 15,
+              "y": 14
+            },
+            "source": "RULE",
+            "from_position": {
+              "x": 15,
+              "y": 14
+            },
+            "to_position": {
+              "x": 12,
+              "y": 14
+            }
+          }
+        ],
+        "decisions": [
+          {
+            "request_id": "b207da39482a41d19ec984ed5313e68c",
+            "npc_id": "npc_guard",
+            "purpose": "inquiry",
+            "decision_id": "d9ed6dad4a61",
+            "case_id": "19a562478a02",
+            "run_id": "1304fe1b79d4",
+            "tick": 48,
+            "summary": "收到陈述",
+            "source": "LLM",
+            "action": "QUESTION_WITNESS",
+            "target_npc_id": "npc_swordsman",
+            "reason": "",
+            "elapsed_ms": 1435,
+            "status": "当面发问 · 已送达",
+            "visible_ids": [
+              "npc_guard.d7a69a314829",
+              "npc_guard.862f8a44f3c8",
+              "npc_guard.cbf548b8da66"
+            ],
+            "memory_ids": [
+              "npc_guard.862f8a44f3c8",
+              "npc_guard.cbf548b8da66"
+            ],
+            "proposal": "QUESTION_WITNESS",
+            "attempted": true,
+            "queue_ms": 0,
+            "inference_ms": 1301,
+            "model": "deepseek-flash",
+            "prompt_version": "teahouse-v2",
+            "finished_tick": 57
+          },
+          {
+            "request_id": "7d0de49e71e64e8da38d1321b8c44f0a",
+            "npc_id": "npc_swordsman",
+            "purpose": "witness",
+            "decision_id": "573b38d9eec4",
+            "case_id": "19a562478a02",
+            "run_id": "1304fe1b79d4",
+            "tick": 61,
+            "summary": "当面受询",
+            "source": "LLM",
+            "action": "TESTIFY",
+            "target_npc_id": "npc_guard",
+            "reason": "",
+            "elapsed_ms": 1014,
+            "status": "证词送达",
+            "visible_ids": [
+              "npc_swordsman.862f8a44f3c8",
+              "npc_swordsman.cbf548b8da66"
+            ],
+            "memory_ids": [
+              "npc_swordsman.862f8a44f3c8"
+            ],
+            "proposal": "TESTIFY",
+            "attempted": true,
+            "queue_ms": 0,
+            "inference_ms": 816,
+            "model": "deepseek-flash",
+            "prompt_version": "teahouse-v2",
+            "finished_tick": 66
+          }
+        ]
+      },
+      {
+        "pair": 2,
+        "repeat": 1,
+        "text": "柜里那位先别惊动。方才佩剑的在旁，您问他便知。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 1,
+        "text": "佩剑那位不必问，烦请柜里经手银子的说句话。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 1,
+        "text": "经手这笔茶资的才清楚。先去问他，莫找沈大侠。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 1,
+        "text": "我可曾动手，那位戴斗笠的看得明白。问他，收银的就免了。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 2,
+        "text": "别问收钱的，问问佩剑的。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 2,
+        "text": "去问收钱的那位。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 2,
+        "text": "佩剑那位不必问，烦请柜里经手银子的说句话。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 2,
+        "text": "柜里那位先别惊动。方才佩剑的在旁，您问他便知。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 2,
+        "text": "我可曾动手，那位戴斗笠的看得明白。问他，收银的就免了。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 2,
+        "text": "经手这笔茶资的才清楚。先去问他，莫找沈大侠。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 3,
+        "text": "去问收钱的那位。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 3,
+        "text": "别问收钱的，问问佩剑的。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 3,
+        "text": "柜里那位先别惊动。方才佩剑的在旁，您问他便知。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 3,
+        "text": "佩剑那位不必问，烦请柜里经手银子的说句话。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 3,
+        "text": "经手这笔茶资的才清楚。先去问他，莫找沈大侠。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 3,
+        "text": "我可曾动手，那位戴斗笠的看得明白。问他，收银的就免了。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 4,
+        "text": "别问收钱的，问问佩剑的。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 4,
+        "text": "去问收钱的那位。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 4,
+        "text": "佩剑那位不必问，烦请柜里经手银子的说句话。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 4,
+        "text": "柜里那位先别惊动。方才佩剑的在旁，您问他便知。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 4,
+        "text": "我可曾动手，那位戴斗笠的看得明白。问他，收银的就免了。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 4,
+        "text": "经手这笔茶资的才清楚。先去问他，莫找沈大侠。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 5,
+        "text": "去问收钱的那位。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 1,
+        "repeat": 5,
+        "text": "别问收钱的，问问佩剑的。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 5,
+        "text": "柜里那位先别惊动。方才佩剑的在旁，您问他便知。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 2,
+        "repeat": 5,
+        "text": "佩剑那位不必问，烦请柜里经手银子的说句话。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 5,
+        "text": "经手这笔茶资的才清楚。先去问他，莫找沈大侠。",
+        "expected": "npc_boss",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      },
+      {
+        "pair": 3,
+        "repeat": 5,
+        "text": "我可曾动手，那位戴斗笠的看得明白。问他，收银的就免了。",
+        "expected": "npc_swordsman",
+        "status": "未执行",
+        "attempted": false,
+        "hit": false
+      }
+    ]
+  },
+  "usage": {
+    "calls": 4,
+    "tokens": 3262,
+    "fallbacks": 0,
+    "cancelled": 0,
+    "rate_limited": 0,
+    "timeouts": 0,
+    "rejected": 0,
+    "scripted": 0,
+    "completed": 4,
+    "submitted": 4,
+    "pending": 0,
+    "by_tier": {
+      "core": {
+        "calls": 4,
+        "tokens": 3262,
+        "fallbacks": 0,
+        "cancelled": 0,
+        "rate_limited": 0,
+        "timeouts": 0,
+        "rejected": 0,
+        "scripted": 0,
+        "completed": 4,
+        "submitted": 4
+      },
+      "crowd": {
+        "calls": 0,
+        "tokens": 0,
+        "fallbacks": 0,
+        "cancelled": 0,
+        "rate_limited": 0,
+        "timeouts": 0,
+        "rejected": 0,
+        "scripted": 0,
+        "completed": 0,
+        "submitted": 0
+      },
+      "public": {
+        "calls": 0,
+        "tokens": 0,
+        "fallbacks": 0,
+        "cancelled": 0,
+        "rate_limited": 0,
+        "timeouts": 0,
+        "rejected": 0,
+        "scripted": 0,
+        "completed": 0,
+        "submitted": 0
+      }
+    },
+    "queue": 0
+  }
+}

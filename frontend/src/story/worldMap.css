@@ -1,0 +1,66 @@
+.river-stage {
+  position:absolute; inset:0; overflow:hidden; isolation:isolate;
+  background:#121e23; touch-action:none; user-select:none;
+}
+.river-stage canvas {
+  position:absolute; inset:0; width:100%; height:100%; display:block;
+  touch-action:none; transition:opacity .26s ease-in-out;
+}
+.river-stage[data-ready="wait"] canvas { opacity:0 }
+.river-stage::before {
+  content:""; position:absolute; z-index:1; inset:0; pointer-events:none;
+  background:radial-gradient(ellipse 78% 88% at 50% 53%,transparent 38%,#0711174c 76%,#071117aa),
+    linear-gradient(to bottom,#09131839,transparent 19%,transparent 76%,#0a101849);
+}
+.river-stage .river-wait,.chronicle .river-stage .river-retry {
+  position:absolute; inset:45% auto auto 50%; transform:translateX(-50%); z-index:2;
+  color:#ebd4a6; text-shadow:0 2px 6px #091418; letter-spacing:.2em;
+}
+.chronicle .river-stage .river-label {
+  position:absolute; top:0; left:0; z-index:2; transform:translate(-150%,-150%);
+  font:600 clamp(15px,min(1.22vw,2.04vh),25px)/1.18 var(--brush);
+  padding:.38em .78em .38em .49em; white-space:nowrap; gap:.48em;
+  letter-spacing:.04em; color:#fae2ae;
+  background:linear-gradient(105deg,#102226f7 10%,#152929f0 75%,#0a171af7);
+  box-shadow:0 3px 12px #090e13a8,inset 0 0 0 2px #112025,inset 0 0 0 3px #b8965139;
+  border:1px solid #cda265; border-radius:.29em;
+  text-shadow:0 1px 3px #141c20; transition:filter .18s, border-color .18s, opacity .15s;
+}
+.river-stage .river-label::after {
+  content:""; width:.4em; height:.4em; position:absolute; bottom:-.5em; left:50%;
+  transform:translateX(-50%) rotate(45deg); background:#fadb97;
+  box-shadow:0 0 0 1px #3e3425,0 0 6px #fed57879;
+  animation:river-hint 2.6s ease-in-out infinite;
+}
+.river-stage .river-label[data-edge="left"]::after,
+.river-stage .river-label[data-edge="right"]::after {
+  top:50%; bottom:auto; animation:none; transform:translateY(-50%) rotate(45deg);
+}
+.river-stage .river-label[data-edge="left"]::after { left:-.55em }
+.river-stage .river-label[data-edge="right"]::after { right:-.55em; left:auto }
+.river-stage .river-sign {
+  display:inline-grid; place-items:center; width:1.55em; height:1.55em; border-radius:2px;
+  color:#ffdeaa; background:#833a2c; border:1px solid #ca8157; font-size:.83em;
+  box-shadow:0 0 0 1px #4b251b; transform:rotate(-4deg); line-height:1;
+}
+.river-stage .river-who { font-weight:400; font-size:.79em; border-left:1px solid #bd985e74; color:#dfcdab; padding-left:.66em }
+.chronicle .river-stage .river-label:is(:hover,:focus-visible,.river-moving):not(:disabled) {
+  color:#ffeabd; border-color:#ffdd98;
+  background:linear-gradient(102deg,#203637,#123136);
+  box-shadow:0 0 1em #dba15942,0 3px 10px #0a0c10a8;
+}
+.chronicle .river-stage .river-label:disabled {
+  opacity:.66; background:#1c292ac7; border-color:#a39378;
+}
+.river-stage .river-label:disabled .river-sign { background:#34524b; border-color:#a8aa88 }
+.river-stage .river-label:disabled::after { display:none }
+.river-stage.river-quiet .river-label::after { animation:none }
+.river-stage.river-quiet canvas { transition:none }
+@keyframes river-hint {
+  0%,100% { translate:0 0; opacity:.84 }
+  52% { translate:0 3px; opacity:1 }
+}
+@media (max-width:740px) {
+  .chronicle .river-stage .river-label { font-size:14px; padding:.57em .59em; gap:.33em }
+  .river-stage .river-who { display:none }
+}

@@ -1,0 +1,10 @@
+# Optional local key file. The image build and frontend never see this mount.
+services:
+  backend:
+    volumes:
+      - type: bind
+        source: ./apikey.txt
+        target: /app/apikey.txt
+        read_only: true
+        bind:
+          create_host_path: false

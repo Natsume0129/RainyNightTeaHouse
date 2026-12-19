@@ -1,0 +1,13 @@
+/.venv/
+__pycache__/
+*.py[cod]
+.env
+/.env.*
+!/.env.example
+/apikey
+/apikey.*
+*.log
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+.local/
